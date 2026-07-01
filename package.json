@@ -1,0 +1,19 @@
+{
+  "name": "proyecto-moriah",
+  "version": "1.0.0",
+  "description": "vacations proyect",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "jaziel garcia",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "pg": "^8.16.3"
+  }
+}

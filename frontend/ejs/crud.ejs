@@ -1,0 +1,30 @@
+<%- include("header.ejs") %>
+
+<body>
+
+    <h1>Client Management</h1>
+
+
+    <!-- Form to add a new client -->
+
+    <form class="item" action="/add" method="post">
+    <input type="text" name="name" placeholder="Name" autocomplete="off" autofocus="true" />
+    <input type="text" name="idNumber" placeholder="ID Number" autocomplete="off" />
+    <input type="text" name="address" placeholder="Address" autocomplete="off" />
+    <input type="date" name="dob" placeholder="Date of Birth" />
+    <select name="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+    <button class="add" type="submit" name="list">+</button>
+    </form>
+    <form action="/personas/read" method="get">
+        <button type="submit">View People</button>
+    </form>
+    
+
+<body>
+
+
+<%- include("footer.ejs") %>
